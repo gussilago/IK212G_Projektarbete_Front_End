@@ -1,0 +1,38 @@
+
+[
+    {
+        "id": 1,
+        "titel": "Utveckling av klubbavtal",
+        "kund": "Lokala fotbollsföreningar",
+        "beskrivning": "Jag arbetade med att ta fram samarbetsavtal för fotbollsföreningar där klubbar erbjuds förmånliga priser på matchkläder, träningsutrustning och fotbollstillbehör. Fokus låg på föreningarnas behov och ekonomiska förutsättningar.",
+        "resultat": "En tydlig modell för långsiktiga samarbeten och enklare inköp för fotbollsföreningar."
+    },
+    {
+        "id": 2,
+        "titel": "Digitalt kontaktformulär",
+        "kund": "Matchstarts kunder",
+        "beskrivning": "Jag arbetade med att utveckla ett digitalt kontaktformulär där kunder och föreningar enkelt kan skicka frågor, produktförfrågningar och önskemål om samarbeten. Formuläret använder JavaScript för att kontrollera användarens inmatning.",
+        "resultat": "En tydligare kontaktväg där kunder får återkoppling vid felaktigt ifyllda formulärfält."
+    },
+    {
+        "id": 3,
+        "titel": "Utveckling av kundservice",
+        "kund": "Matchstarts privatkunder",
+        "beskrivning": "Jag tog fram en struktur för hur Matchstart ska hantera kundfrågor, reklamationer och produktförfrågningar. Arbetet omfattade även vanliga frågor om storlekar, leveranser och returer.",
+        "resultat": "En mer strukturerad kundservice med tydligare och mer enhetliga svar till kunderna."
+    },
+    {
+        "id": 4,
+        "titel": "Samordning av klubbarnas beställningar",
+        "kund": "Fotbollslag och föreningar",
+        "beskrivning": "Jag arbetade med att samordna fotbollsföreningarnas beställningar av matchkläder och träningsutrustning. Arbetet omfattade planering av storlekar, antal, budget och leveranser inför kommande fotbollssäsonger.",
+        "resultat": "Enklare planering och färre missförstånd vid gemensamma beställningar."
+    },
+    {
+        "id": 5,
+        "titel": "Effektivisering av butiksverksamheten",
+        "kund": "Matchstart",
+        "beskrivning": "Jag analyserade butikens dagliga arbetsuppgifter och tog fram rutiner för lagerhantering, arbetsfördelning, kundbemötande och produktpresentation. Målet var att skapa en tydligare och mer effektiv arbetsstruktur.",
+        "resultat": "En mer organiserad butiksverksamhet med tydligare arbetsrutiner och bättre förutsättningar för en positiv kundupplevelse."
+    }
+]

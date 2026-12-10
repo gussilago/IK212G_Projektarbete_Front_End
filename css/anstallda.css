@@ -1,0 +1,81 @@
+/* ANSTÄLLDA | Formger korten i anstallda.html. style.css ger den gemensamma knappstilen. */
+/* ANSTÄLLDA | grid-auto-rows ger kortens rader samma höjd trots olika långa beskrivningar.
+   gap håller isär korten i båda riktningarna. */
+.card-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-auto-rows: 1fr;
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+/* border-box räknar in padding och kant i höjden så att kortet ryms i sin Grid-ruta. */
+.card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 1.5rem;
+  text-align: center;
+  border-top: 4px solid #0E7C3A;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s, box-shadow 0.3s;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  box-sizing: border-box;
+}
+
+/* Flexbox staplar innehållet. Automatisk toppmarginal tar upp ledigt utrymme ovanför länken
+   så att länkarna ligger i höjd med varandra trots olika textlängder. */
+.card .btn {
+  margin-top: auto;
+  align-self: center;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 18px rgba(14, 124, 58, 0.2);
+}
+
+/* object-fit: cover beskär porträttet till den fasta bildytan och behåller dess proportioner. */
+.profile-img {
+  width: 130px;
+  height: 130px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #0E7C3A;
+  margin: 0 auto 1rem auto;
+  display: block;
+}
+
+.card h3 {
+  margin: 0.5rem 0 0.2rem 0;
+  color: #0d0d0d;
+}
+
+.card p {
+  font-size: 0.95rem;
+  color: #444;
+  margin-bottom: 1.2rem;
+}
+
+.role {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #15803d;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+/* RESPONSIV LAYOUT | På smala skärmar får varje kort hela raden. Från 600 px ryms två
+   kolumner och från 900 px fyra, med samma mellanrum mellan korten. */
+@media (min-width: 600px) {
+  .card-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 900px) {
+  .card-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}

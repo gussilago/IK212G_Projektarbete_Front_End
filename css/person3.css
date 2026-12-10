@@ -1,0 +1,140 @@
+.presentation,
+.kompetenser,
+.bildspel,
+.projekt {
+    margin-top: 2rem;
+}
+
+.presentation {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.profilbild {
+    width: 250px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.presentation h2 {
+    margin-top: 0;
+}
+
+.yrkesroll {
+    color: #0E7C3A;
+    font-weight: bold;
+}
+
+.kompetenser-och-bildspel {
+    display: grid;
+    gap: 2rem;
+}
+
+.kompetenser p {
+    margin-bottom: 0.3rem;
+}
+
+.stapel {
+    background-color: #dddddd;
+    height: 20px;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.stapelfyllning {
+    background-color: #0E7C3A;
+    height: 100%;
+    transform-origin: left;
+    animation: fyllstapel 2s;
+}
+
+.hallbarhet {
+    width: 95%;
+}
+
+.utveckling {
+    width: 90%;
+}
+
+.projektledning {
+    width: 85%;
+}
+
+.miljoanalys {
+    width: 80%;
+}
+
+@keyframes fyllstapel {
+    from {
+        transform: scaleX(0);
+    }
+
+    to {
+        transform: scaleX(1);
+    }
+}
+
+.bildspel img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.bildspelsknappar {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 1rem;
+}
+
+.bildspelsknappar button {
+    border: none;
+    cursor: pointer;
+}
+
+#sokprojekt,
+#sortering {
+    padding: 0.5rem;
+    margin-bottom: 1.5rem;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    max-width: 100%;
+}
+
+#projektlista {
+    display: grid;
+    gap: 1.5rem;
+}
+
+.projektkort {
+    background-color: white;
+    padding: 1.5rem;
+    border-radius: 8px;
+    border-left: 4px solid #0E7C3A;
+    transition: transform 0.3s;
+}
+
+.projektkort.aktiv {
+    transform: translateY(-5px);
+}
+
+.projektkort h3 {
+    margin-top: 0;
+}
+
+@media (min-width: 768px) {
+    .presentation {
+        flex-direction: row;
+        align-items: flex-start;
+    }
+
+    .kompetenser-och-bildspel {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    #projektlista {
+        grid-template-columns: 1fr 1fr;
+    }
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "titel": "Optimering av MatchStarts skosortiment",
+    "kund": "MatchStarts kunder",
+    "beskrivning": "Jag ansvarade för att analysera och utveckla vårt utbud av fotbollsskor för olika underlag, spelstilar och målgrupper. Arbetet omfattade produktjämförelser, materialanalyser, passformstester och kartläggning av aktuella trender inom fotbollsutrustning.",
+    "resultat": "Resultatet blev ett mer strukturerat sortiment där kunder enklare kan hitta rätt fotbollsskor utifrån behov, spelnivå och budget."
+  },
+  {
+    "id": 2,
+    "titel": "Utrustningspaket för ungdomsfotboll",
+    "kund": "Ungdomslag och föreningar",
+    "beskrivning": "Jag tog fram färdiga utrustningspaket med bollar, koner, västar och träningsmaterial anpassade för nystartade lag och ungdomsverksamheter. Fokus låg på kvalitet, prisvärdhet och lång hållbarhet.",
+    "resultat": "Projektet resulterade i tydliga paketlösningar som gör det enklare för föreningar att planera sina inköp inför en ny säsong."
+  },
+  {
+    "id": 3,
+    "titel": "Utveckling av MatchStarts målvaktssortiment",
+    "kund": "Målvakter på alla nivåer",
+    "beskrivning": "Jag genomförde en genomgång av marknadens målvaktshandskar och analyserade egenskaper som greppförmåga, komfort, slitstyrka och vädertålighet för att bredda vårt sortiment.",
+    "resultat": "MatchStart fick ett mer heltäckande utbud med produkter anpassade för både träning, matchspel och olika budgetnivåer."
+  },
+  {
+    "id": 4,
+    "titel": "Expansion av supporter- och tillbehörssortimentet",
+    "kund": "Fotbollssupportrar och lokala klubbar",
+    "beskrivning": "Jag arbetade med att identifiera och välja ut produkter som kompletterar fotbollsutrustningen, bland annat halsdukar, mössor, vattenflaskor och andra supportertillbehör.",
+    "resultat": "Satsningen skapade ett bredare sortiment som stärker MatchStarts erbjudande både för spelare och supportrar."
+  },
+  {
+    "id": 5,
+    "titel": "Hållbarhetsanalys av träningsutrustning",
+    "kund": "MatchStart och dess leverantörer",
+    "beskrivning": "Jag utvärderade träningsutrustning ur ett hållbarhetsperspektiv genom att jämföra materialval, livslängd och möjligheter till återanvändning hos flera leverantörer.",
+    "resultat": "Arbetet ledde till rekommendationer om mer hållbara produktalternativ som bidrar till minskad resursförbrukning och längre produktlivscykler."
+  }
+]

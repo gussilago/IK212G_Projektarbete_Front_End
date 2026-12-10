@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="sv">
+<!-- PERSON4 | Tompas profil. Person4.css styr layouten och Person4.js sköter sidans interaktioner. -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tompa Tjur – Matchstart</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/Person4.css">
+</head>
+<body>
+    <!-- NAVIGATION | Vanliga HTML-länkar och samma MOBILMENY som på startsidan. -->
+    <header>
+        <div class="logo-container">
+            <img src="bilder/Logga.png" class="logo-img" alt="">
+            <h1>Matchstart</h1>
+        </div>
+
+        <!-- Hamburgermeny med kryssruta enligt livekodningen i LK4. -->
+        <input type="checkbox" id="menu-toggle" aria-label="Meny" aria-controls="menu">
+        <label for="menu-toggle" id="menuIcon">&#9776;</label>
+
+        <nav class="huvudnavigation" aria-label="Huvudmeny">
+            <ul id="menu">
+                <li><a href="index.html">Startsida</a></li>
+                <li><a href="anstallda.html">Anställda</a></li>
+                <li><a href="kontakt.html">Kontakt</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="tompa-profil">
+        <a class="tompa-tillbaka" href="anstallda.html">Tillbaka till Anställda</a>
+
+        <section class="tompa-presentation" aria-labelledby="tompa-namn">
+            <div class="tompa-portram">
+                <!-- Porträttet är en knapp så att firandet även går att starta med tangentbord. -->
+                <button type="button" class="tompa-portrattknapp">
+                    <img src="bilder/Person4.png" width="1254" height="1254"
+                         alt="Tompa Tjur, en tjur i svart och grön fotbollströja med en boll under armen">
+                </button>
+            </div>
+            <div class="tompa-om">
+                <h2 id="tompa-namn">Tompa Tjur</h2>
+                <p class="tompa-roll"><strong>Marknadsförings- och eventansvarig</strong></p>
+                <p class="tompa-slogan"><em>Från första idé till fullsatt läktare.</em></p>
+
+                <h3>Om mig</h3>
+                <p>Fotboll är så mycket mer än de där 90 minuterna på planen. Det är förväntningarna inför matchen, gemenskapen på läktaren och historierna man tar med sig hem. Det är just det jag brinner för.</p>
+                <p>På Matchstart ansvarar jag för marknadsföring, evenemang och samarbeten med föreningar och företag. Ena dagen planerar jag en fotbollsturnering, nästa sitter jag med en kampanj inför ett lokalderby. Variationen är en stor del av varför jag trivs så bra med mitt jobb.</p>
+                <p>Jag gillar att vara med hela vägen, från de första idéerna runt ett mötesbord till den dag då portarna öppnas och besökarna strömmar in. Det är först då man verkligen får se vad allt arbete har lett till.</p>
+
+                <h3>Mitt arbetssätt</h3>
+                <p>Bra idéer är viktiga, men någon måste också se till att de blir verklighet. Jag tycker om att ha ordning på detaljerna, samtidigt som det måste finnas utrymme för spontanitet och nya infallsvinklar.</p>
+                <p>Oavsett om jag arbetar med en liten fotbollsförening eller en större evenemangsarrangör börjar jag med samma fråga: Vad vill vi att människor ska känna, uppleva och komma ihåg?</p>
+                <p>Sedan ser vi till att det händer.</p>
+            </div>
+        </section>
+
+        <div class="tompa-arbete">
+            <!-- KOMPETENSSTAPLAR | Nivåklasserna ger sex fasta värden. KONFETTI OCH MATCHKÄNSLA styrs av porträttknappen. -->
+            <section class="tompa-panel" aria-labelledby="kompetenser-rubrik">
+                <h2 id="kompetenser-rubrik">Kompetenser</h2>
+                <!-- Procenten står i text, så själva staplarna är dekorativa för skärmläsare. -->
+                <ul class="kompetenslista">
+                    <li>
+                        <div class="kompetensrad">
+                            <span>Eventplanering</span>
+                            <span>95 %</span>
+                        </div>
+                        <div class="kompetensspar" aria-hidden="true">
+                            <div class="kompetensfyllning niva-95"></div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="kompetensrad">
+                            <span>Projektledning</span>
+                            <span>90 %</span>
+                        </div>
+                        <div class="kompetensspar" aria-hidden="true">
+                            <div class="kompetensfyllning niva-90"></div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="kompetensrad">
+                            <span>Marknadsföringsstrategi</span>
+                            <span>90 %</span>
+                        </div>
+                        <div class="kompetensspar" aria-hidden="true">
+                            <div class="kompetensfyllning niva-90"></div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="kompetensrad">
+                            <span>Varumärkesutveckling</span>
+                            <span>85 %</span>
+                        </div>
+                        <div class="kompetensspar" aria-hidden="true">
+                            <div class="kompetensfyllning niva-85"></div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="kompetensrad">
+                            <span>Digital marknadsföring</span>
+                            <span>85 %</span>
+                        </div>
+                        <div class="kompetensspar" aria-hidden="true">
+                            <div class="kompetensfyllning niva-85"></div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="kompetensrad">
+                            <span>Sponsring och partnerskap</span>
+                            <span>80 %</span>
+                        </div>
+                        <div class="kompetensspar" aria-hidden="true">
+                            <div class="kompetensfyllning niva-80"></div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="kompetensrad">
+                            <span>Matchkänsla</span>
+                            <span id="firandetext">0 %</span>
+                        </div>
+                        <div class="kompetensspar" aria-hidden="true">
+                            <div class="firandestapel" id="firandestapel"></div>
+                        </div>
+                        <p class="firande-instruktion">(Klicka på profilbilden)</p>
+                    </li>
+                </ul>
+            </section>
+
+            <!-- BILDSPEL | Person4.js uppdaterar bilden, bildtexten och räknaren vid bildbyte. -->
+            <section class="tompa-panel" aria-labelledby="bildspel-rubrik">
+                <h2 id="bildspel-rubrik">Mitt arbete i bilder</h2>
+                <figure class="tompa-bildspel">
+                    <img id="bildspelsbild" src="bilder/tompa/avspark-cup.png" width="1672" height="941"
+                         alt="Fotbollsturnering sedd ovanifrån med flera planer, lag och tält">
+                    <figcaption id="bildspelstext">Avspark Cup – regional fotbollsturnering för ungdomslag.</figcaption>
+                </figure>
+                <div class="bildspelskontroller">
+                    <button type="button" class="btn" id="foregaende-bild">Föregående</button>
+                    <span id="bildraknare" aria-live="polite">1 / 6</span>
+                    <button type="button" class="btn" id="nasta-bild">Nästa</button>
+                </div>
+            </section>
+        </div>
+
+        <!-- PROJEKTDATA | Person4.js fyller listan från JSON. FILTRERING OCH SORTERING styr vad som visas. -->
+        <section class="tompa-projekt" aria-labelledby="projekt-rubrik">
+            <h2 id="projekt-rubrik">Genomförda projekt</h2>
+            <p>Kunder, projekt och resultat är fiktiva exempel för utbildningsprojektet.</p>
+
+            <div class="projektfilter">
+                <div>
+                    <label for="projektsok">Sök i projekt</label>
+                    <input id="projektsok" type="search" placeholder="Sök projekt eller kund...">
+                </div>
+                <div>
+                    <label for="projektkategori">Kategori</label>
+                    <select id="projektkategori">
+                        <option value="">Alla kategorier</option>
+                        <option>Evenemang</option>
+                        <option>Marknadsföring</option>
+                        <option>Partnerskap</option>
+                        <option>Varumärke</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="projektsortering">Sortera efter</label>
+                    <select id="projektsortering">
+                        <option value="standard">Standardordning</option>
+                        <option value="titel-stigande">Projektnamn A–Ö</option>
+                        <option value="titel-fallande">Projektnamn Ö–A</option>
+                        <option value="kund">Kundnamn A–Ö</option>
+                        <option value="nyast">Senaste projekt först</option>
+                    </select>
+                </div>
+                <button type="button" id="aterstall-projektfilter" class="btn">Återställ filter</button>
+            </div>
+
+            <!-- Statusen läses upp vid ändringar utan att flytta fokus (kursboken, kapitel 5). -->
+            <p id="projektstatus" role="status">Läser in projekten…</p>
+            <!-- JavaScript fyller listan med projekt från JSON-filen. -->
+            <div id="projektlista" class="projektlista"></div>
+        </section>
+    </main>
+
+    <footer>Matchstart</footer>
+    <!-- Biblioteken laddas före profilskriptet. Sidans HTML ligger redan ovanför. -->
+    <script src="https://cdn.jsdelivr.net/npm/axios@1.21.1/dist/axios.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.4/dist/confetti.browser.min.js"></script>
+    <script src="js/Person4.js"></script>
+</body>
+</html>

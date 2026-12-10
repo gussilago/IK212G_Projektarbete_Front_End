@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jonas Tiger</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/person3.css">
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js" defer></script>
+    <script src="js/person3.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <div class="logo-container">
+            <img src="bilder/Logga.png" class="logo-img" alt="">
+            <h1>Matchstart</h1>
+        </div>
+
+        <input type="checkbox" id="menu-toggle" aria-label="Meny" aria-controls="menu">
+        <label for="menu-toggle" id="menuIcon">&#9776;</label>
+
+        <nav class="huvudnavigation" aria-label="Huvudmeny">
+            <ul id="menu">
+                <li><a href="index.html">Startsida</a></li>
+                <li><a href="anstallda.html">Anställda</a></li>
+                <li><a href="kontakt.html">Kontakt</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <a href="anstallda.html">Tillbaka till Anställda</a>
+
+        <section class="presentation">
+            <img src="bilder/Person3.png" alt="Jonas Tiger" class="profilbild">
+
+            <div>
+                <h2>Jonas Tiger</h2>
+                <p class="yrkesroll">Hållbarhets- och utvecklingsansvarig</p>
+
+                <p>
+                    Jag arbetar med hållbarhet och utveckling på Matchstart.
+                    Mitt arbete handlar om att hitta nya lösningar som minskar
+                    vår miljöpåverkan och gör fotbollen tillgänglig för fler.
+                </p>
+
+                <p>
+                    Jag samarbetar med företag och fotbollsföreningar för att
+                    bland annat utveckla återbruk av fotbollsutrustning,
+                    förbättra leveranser och minska onödigt avfall.
+                    Jag tycker att bra fotbollsutrustning ska kunna användas
+                    länge och av fler än en person.
+                </p>
+            </div>
+        </section>
+        <div class="kompetenser-och-bildspel">
+            <section class="kompetenser">
+                <h2>Mina kompetenser</h2>
+
+                <p>Hållbarhetsarbete – 95%</p>
+                <div class="stapel">
+                    <div class="stapelfyllning hallbarhet"></div>
+                </div>
+
+                <p>Verksamhetsutveckling – 90%</p>
+                <div class="stapel">
+                    <div class="stapelfyllning utveckling"></div>
+                </div>
+
+                <p>Projektledning – 85%</p>
+                <div class="stapel">
+                    <div class="stapelfyllning projektledning"></div>
+                </div>
+
+                <p>Miljöanalys – 80%</p>
+                <div class="stapel">
+                    <div class="stapelfyllning miljoanalys"></div>
+                </div>
+            </section>
+            <section class="bildspel">
+                <h2>Mitt arbete i bilder</h2>
+
+                <img id="bildspelsbild" src="bilder/jonas/aterbruk-begagnade.png" alt="Återbruk av fotbollsskor">
+
+                <div class="bildspelsknappar">
+                    <button type="button" id="foregaende" class="btn">Föregående</button>
+                    <button type="button" id="nasta" class="btn">Nästa</button>
+                </div>
+            </section>
+        </div>
+
+        <section class="projekt">
+            <h2>Mina projekt</h2>
+
+            <label for="sokprojekt">Sök projekt:</label>
+            <input type="search" id="sokprojekt" placeholder="Sök på projektnamn">
+
+            <label for="sortering">Sortera projekt:</label>
+            <select id="sortering">
+                <option value="stigande">A-Ö</option>
+                <option value="fallande">Ö-A</option>
+            </select>
+
+            <div id="projektlista"></div>
+        </section>
+
+    </main>
+</body>
+
+</html>

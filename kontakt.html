@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="sv">
+<!-- KONTAKTFORMULÄR | style.css ger gemensam layout och kontakt.css formger själva formuläret.
+     defer väntar med kontakt.js tills HTML-strukturen är läst och fälten finns. -->
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt - Matchstart</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/kontakt.css">
+    <script src="js/kontakt.js" defer></script>
+</head>
+
+<body>
+
+    <!-- NAVIGATION | Länkarnas href leder till andra HTML-dokument. style.css styr menyn. -->
+    <header>
+        <div class="logo-container">
+            <img src="bilder/Logga.png" class="logo-img" alt="">
+            <h1>Matchstart</h1>
+        </div>
+
+        <input type="checkbox" id="menu-toggle" aria-label="Meny" aria-controls="menu">
+        <label for="menu-toggle" id="menuIcon">&#9776;</label>
+
+        <nav class="huvudnavigation" aria-label="Huvudmeny">
+            <ul id="menu">
+                <li><a href="index.html">Startsida</a></li>
+                <li><a href="anstallda.html">Anställda</a></li>
+                <li><a href="kontakt.html" aria-current="page">Kontakt</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Kontakta oss</h2>
+
+        <p>
+            Har du frågor om våra fotbollsskor eller matchtröjor?
+            Kontakta oss gärna via formuläret nedan.
+        </p>
+
+        <!-- KONTAKTFORMULÄR | Varje label kopplas med for till ett id. Ett klick på etiketten flyttar fokus till fältet.
+     kontakt.js använder samma id:n för att läsa värdena och visa återkoppling. -->
+        <form>
+            <label for="namn">Namn:</label>
+            <input type="text" id="namn" name="namn">
+
+            <label for="telefon">Telefonnummer:</label>
+            <input type="tel" id="telefon" name="telefon">
+
+            <!-- type="email" ger webbläsaren en egen formatkontroll. kontakt.js gör också egna kontroller. -->
+            <label for="epost">E-postadress:</label>
+            <input type="email" id="epost" name="epost">
+
+            <label for="meddelande">Meddelande:</label>
+            <textarea id="meddelande" name="meddelande"></textarea>
+
+            <!-- Skicka försöker skicka formuläret. kontakt.js fångar submit och stoppar den vanliga inskickningen. -->
+            <button type="submit">Skicka</button>
+        </form>
+
+    </main>
+
+</body>
+
+</html>

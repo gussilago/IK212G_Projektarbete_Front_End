@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Valle Varg - Matchstart</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/person1.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js" defer></script>
+    <script src="js/person1.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+
+        <div class="logo-container">
+            <img src="bilder/Logga.png" class="logo-img" alt="">
+            <h1>Matchstart</h1>
+        </div>
+
+        <input type="checkbox" id="menu-toggle" aria-label="Meny" aria-controls="menu">
+
+        <label for="menu-toggle" id="menuIcon">&#9776;</label>
+
+        <nav class="huvudnavigation" aria-label="Huvudmeny">
+
+            <ul id="menu">
+                <li><a href="index.html">Startsida</a></li>
+                <li><a href="anstallda.html">Anställda</a></li>
+                <li><a href="kontakt.html">Kontakt</a></li>
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <main class="person1-sida">
+
+        <a href="anstallda.html">Tillbaka till Anställda</a>
+
+        <section class="presentation">
+
+            <div class="profil-container">
+
+                <button type="button" id="valle-knapp" aria-label="Starta fotbollsanimation">
+
+                    <img src="bilder/Person1.png" alt="Valle Varg" class="profilbild">
+
+                </button>
+
+                <span id="fotboll" aria-hidden="true">⚽</span>
+
+            </div>
+
+            <div>
+
+                <h2>Valle Varg</h2>
+
+                <p class="yrkesroll">
+                    Butikschef och klubbansvarig
+                </p>
+
+                <p>Starka relationer. Bättre fotboll.</p>
+
+            </div>
+
+        </section>
+
+        <section class="om-mig">
+
+            <h2>Om mig</h2>
+
+            <p>
+                Fotboll har alltid varit ett stort intresse för mig.
+                För mig handlar fotboll inte bara om vad som händer
+                på planen, utan också om gemenskapen och människorna
+                runt omkring sporten.
+            </p>
+
+            <p>
+                På Matchstart arbetar jag som butikschef och
+                klubbansvarig. Jag ansvarar för den dagliga
+                butiksverksamheten, kundkontakten och våra samarbeten
+                med fotbollsföreningar. Mitt arbete handlar om att
+                skapa en positiv kundupplevelse och hjälpa både
+                spelare och föreningar att hitta rätt utrustning.
+            </p>
+
+            <p>
+                Mitt mål är att Matchstart ska vara ett självklart
+                val för både privatkunder och fotbollsföreningar.
+                Genom bra service, tydlig kommunikation och
+                långsiktiga samarbeten vill jag bidra till att
+                göra fotbollen mer tillgänglig för alla.
+            </p>
+
+        </section>
+
+        <section class="arbetssatt">
+
+            <h2>Mitt arbetssätt</h2>
+
+            <p>
+                Jag tror att bra kundservice börjar med att lyssna
+                på kunden. Alla spelare och föreningar har olika
+                behov, budgetar och förutsättningar. Därför arbetar
+                jag för att hitta lösningar som passar varje kund.
+            </p>
+
+            <p>
+                Som klubbansvarig lägger jag stor vikt vid att
+                bygga långsiktiga relationer med fotbollsföreningar.
+                Genom tydlig kommunikation, planering och
+                regelbunden uppföljning vill jag skapa samarbeten
+                som gynnar både Matchstart och föreningarna.
+            </p>
+
+            <p>
+                Jag arbetar strukturerat och lösningsorienterat
+                med fokus på kundnöjdhet, kvalitet och utveckling
+                av vår verksamhet.
+            </p>
+
+        </section>
+
+        <div class="kompetenser-och-bildspel">
+
+            <section class="kompetenser">
+
+                <h2>Mina kompetenser</h2>
+
+                <p>Butiksledning – 95%</p>
+
+                <div class="stapel">
+                    <div class="stapelfyllning niva-95"></div>
+                </div>
+
+                <p>Kundservice – 90%</p>
+
+                <div class="stapel">
+                    <div class="stapelfyllning niva-90"></div>
+                </div>
+
+                <p>Webbutveckling – 80%</p>
+
+                <div class="stapel">
+                    <div class="stapelfyllning niva-80"></div>
+                </div>
+
+                <p>Försäljning – 85%</p>
+
+                <div class="stapel">
+                    <div class="stapelfyllning niva-85"></div>
+                </div>
+
+                <p>Föreningssamarbeten – 95%</p>
+
+                <div class="stapel">
+                    <div class="stapelfyllning niva-95"></div>
+                </div>
+
+            </section>
+
+            <section class="bildspel">
+
+                <h2>Mitt arbete i bilder</h2>
+
+                <img id="bildspel-bild" src="bilder/valle/kundkontakt.png" alt="Kundkontakt och personlig rådgivning">
+
+                <p id="bildtext" aria-live="polite">
+                    Kundkontakt och personlig rådgivning
+                </p>
+
+                <div class="bildspel-knappar">
+
+                    <button type="button" id="knapp-forra" class="btn">
+                        Föregående
+                    </button>
+
+                    <button type="button" id="knapp-nasta" class="btn">
+                        Nästa
+                    </button>
+
+                </div>
+
+            </section>
+
+        </div>
+
+        <section class="projekt">
+
+            <h2>Mina projekt</h2>
+
+            <div class="projektfilter">
+
+                <label for="sokprojekt">Sök projekt:</label>
+
+                <input type="search" id="sokprojekt" placeholder="Sök på projektnamn">
+
+                <label for="sortering">Sortera projekt:</label>
+
+                <select id="sortering">
+                    <option value="stigande">A-Ö</option>
+                    <option value="fallande">Ö-A</option>
+                </select>
+
+            </div>
+
+            <p id="projektstatus" aria-live="polite">
+                Hämtar projekt...
+            </p>
+
+            <div id="projektlista"></div>
+
+        </section>
+
+    </main>
+
+</body>
+
+</html>

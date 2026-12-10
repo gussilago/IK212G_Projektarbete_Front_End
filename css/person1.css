@@ -1,0 +1,327 @@
+.person1-sida .presentation,
+.person1-sida .om-mig,
+.person1-sida .arbetssatt,
+.person1-sida .kompetenser,
+.person1-sida .bildspel,
+.person1-sida .projekt {
+    margin-top: 2rem;
+}
+
+.person1-sida .presentation {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2.5rem;
+    text-align: center;
+}
+
+.person1-sida .profilbild {
+    width: 280px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+}
+
+.person1-sida .presentation h2 {
+    margin-top: 0;
+    margin-bottom: 0.5rem;
+    border-left: none;
+    padding-left: 0;
+    font-size: 2.2rem;
+}
+
+.person1-sida .yrkesroll {
+    color: #0E7C3A;
+    font-weight: bold;
+    font-size: 1.1rem;
+    margin-top: 0;
+    margin-bottom: 1rem;
+}
+
+.person1-sida .presentation div p:last-child {
+    color: #555555;
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+.person1-sida .om-mig p,
+.person1-sida .arbetssatt p {
+    line-height: 1.6;
+    margin-bottom: 1rem;
+}
+
+.person1-sida .kompetenser-och-bildspel {
+    display: grid;
+    gap: 2rem;
+}
+
+.person1-sida .kompetenser p {
+    margin-bottom: 0.3rem;
+}
+
+.person1-sida .stapel {
+    background-color: #dddddd;
+    height: 20px;
+    border-radius: 5px;
+    overflow: hidden;
+    margin-bottom: 1rem;
+}
+
+.person1-sida .stapelfyllning {
+    background-color: #0E7C3A;
+    height: 100%;
+    transform-origin: left;
+    animation: fyllstapel 2s;
+}
+
+.person1-sida .niva-95 {
+    width: 95%;
+}
+
+.person1-sida .niva-90 {
+    width: 90%;
+}
+
+.person1-sida .niva-85 {
+    width: 85%;
+}
+
+.person1-sida .niva-80 {
+    width: 80%;
+}
+
+@keyframes fyllstapel {
+
+    from {
+        transform: scaleX(0);
+    }
+
+    to {
+        transform: scaleX(1);
+    }
+
+}
+
+.person1-sida .bildspel img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.person1-sida #bildtext {
+    text-align: center;
+    color: #555555;
+    font-size: 0.95rem;
+    margin-top: 0.5rem;
+}
+
+.person1-sida .bildspel-knappar {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.person1-sida .bildspel-knappar button {
+    background-color: #0E7C3A;
+    color: white;
+    padding: 0.5rem 1rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.person1-sida .bildspel-knappar button:hover {
+    background-color: #095C2A;
+}
+
+.person1-sida .projektfilter {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-bottom: 2rem;
+}
+
+.person1-sida #sokprojekt,
+.person1-sida #sortering {
+    padding: 0.6rem;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    max-width: 100%;
+    background-color: white;
+    font-size: 1rem;
+}
+
+.person1-sida #sokprojekt:focus,
+.person1-sida #sortering:focus {
+    outline: 2px solid #0E7C3A;
+    outline-offset: 2px;
+}
+
+.person1-sida #projektlista {
+    display: grid;
+    gap: 1.5rem;
+}
+
+.person1-sida .projekt-kort {
+    background-color: white;
+    padding: 1.5rem;
+    border-radius: 8px;
+    border-left: 4px solid #0E7C3A;
+    transition: transform 0.3s;
+}
+
+.person1-sida .projekt-kort.aktiv {
+    transform: translateY(-5px);
+}
+
+.person1-sida .projekt-kort h3 {
+    margin-top: 0;
+    margin-bottom: 1rem;
+}
+
+.person1-sida .projekt-kort p {
+    line-height: 1.6;
+    margin-bottom: 1rem;
+}
+
+.person1-sida #projektstatus {
+    color: #555555;
+    margin-bottom: 1rem;
+}
+
+.person1-sida .profil-container {
+    position: relative;
+    max-width: 100%;
+}
+
+.person1-sida #valle-knapp {
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    max-width: 100%;
+}
+
+.person1-sida #valle-knapp .profilbild {
+    display: block;
+    transition: transform 0.3s;
+}
+
+.person1-sida #valle-knapp:hover .profilbild {
+    transform: scale(1.05);
+}
+
+.person1-sida #valle-knapp:focus-visible {
+    outline: 2px solid #0E7C3A;
+    border-radius: 12px;
+}
+
+.person1-sida #fotboll {
+    position: absolute;
+    bottom: 10px;
+    right: 0;
+    font-size: 45px;
+    opacity: 0;
+    pointer-events: none;
+    z-index: 10;
+}
+
+.person1-sida #fotboll.snurrar {
+    animation: fotbollsanimation 1.6s ease-in-out;
+}
+
+@keyframes fotbollsanimation {
+
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+    }
+
+    25% {
+        transform: translateY(-120px) rotate(180deg);
+        opacity: 1;
+    }
+
+    50% {
+        transform: translateY(0) rotate(360deg);
+        opacity: 1;
+    }
+
+    75% {
+        transform: translateY(-60px) rotate(540deg);
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(0) rotate(720deg);
+        opacity: 0;
+    }
+
+}
+
+@media (min-width: 768px) {
+
+    .person1-sida .presentation {
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+        text-align: left;
+    }
+
+    .person1-sida .kompetenser-och-bildspel {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .person1-sida #projektlista {
+        grid-template-columns: 1fr 1fr;
+    }
+
+}
+
+@media (max-width: 767px) {
+
+    .person1-sida .profilbild {
+        width: 220px;
+    }
+
+    .person1-sida .bildspel img {
+        height: 250px;
+    }
+
+    .person1-sida .projektfilter {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .person1-sida .stapelfyllning {
+        animation: none;
+    }
+
+    .person1-sida .projekt-kort {
+        transition: none;
+    }
+
+    .person1-sida .projekt-kort.aktiv {
+        transform: none;
+    }
+
+    .person1-sida #valle-knapp .profilbild {
+        transition: none;
+    }
+
+    .person1-sida #valle-knapp:hover .profilbild {
+        transform: none;
+    }
+
+    .person1-sida #fotboll.snurrar {
+        animation-duration: 0.01s;
+    }
+
+}

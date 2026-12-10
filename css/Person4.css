@@ -1,0 +1,371 @@
+/* PERSON4 | Kompletterar style.css med Tompas layout, projektkort och animationer. */
+.tompa-tillbaka {
+  display: inline-block;
+  margin-bottom: 1.25rem;
+  color: #0a5c2b;
+}
+
+/* Grid delar upp presentationen och arbetsproverna (kursboken, kapitel 16). */
+.tompa-presentation,
+.tompa-arbete {
+  display: grid;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.tompa-presentation {
+  align-items: start;
+}
+
+.tompa-portram {
+  max-width: 340px;
+  margin: 0 auto;
+  background-color: #dfebe2;
+  border-radius: 12px;
+  border-bottom: 4px solid #0e7c3a;
+}
+
+.tompa-portram img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px 12px 0 0;
+}
+
+.tompa-om h2 {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 2.5rem;
+  line-height: 1.12;
+}
+
+.tompa-roll {
+  margin: 0.4rem 0;
+  color: #0a5c2b;
+  font-weight: bold;
+}
+
+.tompa-slogan {
+  margin: 0.65rem 0 1.5rem;
+  font-size: 1.2rem;
+}
+
+.tompa-om h3 {
+  margin: 1rem 0 0.35rem;
+}
+
+.tompa-om h3 + p,
+.tompa-om p:last-child {
+  margin: 0;
+}
+
+.tompa-panel,
+.tompa-projektkort {
+  padding: 1rem;
+  background-color: #fff;
+  border: 1px solid #d5dbd8;
+  border-radius: 8px;
+}
+
+.tompa-panel h2,
+.tompa-projekt h2 {
+  margin-top: 0;
+}
+
+.kompetenslista {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.kompetenslista li + li {
+  margin-top: 0.9rem;
+}
+
+.kompetensrad {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.25rem;
+  font-weight: bold;
+}
+
+/* Håller talet och procenttecknet på samma rad när kompetensnamnet behöver mer plats. */
+.kompetensrad span:last-child {
+  white-space: nowrap;
+}
+
+.kompetensspar {
+  height: 0.65rem;
+  overflow: hidden;
+  border-radius: 6px;
+  background-color: #e0e9e2;
+}
+
+/* Nivåklassen anger slutbredden. scaleX fyller stapeln från vänster (kapitel 18). */
+/* KOMPETENSSTAPLAR | Varje nivåklass sätter slutbredden. */
+.kompetensfyllning {
+  height: 100%;
+  border-radius: inherit;
+  background-color: #0e7c3a;
+  transform-origin: left;
+  animation-name: fyll-kompetens;
+  animation-duration: 2s;
+  animation-timing-function: ease-out;
+}
+
+.niva-95 {
+  width: 95%;
+}
+
+.niva-90 {
+  width: 90%;
+}
+
+.niva-85 {
+  width: 85%;
+}
+
+.niva-80 {
+  width: 80%;
+}
+
+@keyframes fyll-kompetens {
+  from {
+    transform: scaleX(0);
+  }
+
+  to {
+    transform: scaleX(1);
+  }
+}
+
+/* Matchkänsla startar tom. CSS animerar bredden som ändras vid klick (LK3). */
+/* KONFETTI OCH MATCHKÄNSLA | Person4.js ändrar bredden. CSS sköter övergången på en halv sekund. */
+.firandestapel {
+  width: 0%;
+  height: 100%;
+  border-radius: inherit;
+  background-color: #0e7c3a;
+  transition: width 0.5s ease-out;
+}
+
+.firande-instruktion {
+  margin: 0.3rem 0 0;
+  font-size: 0.875rem;
+}
+
+/* BILDSPEL | Bilden anpassas till panelens bredd. */
+.tompa-bildspel {
+  margin: 0;
+}
+
+/* Bilden fyller panelens bredd. Automatisk höjd bevarar proportionerna när bredden ändras. */
+.tompa-bildspel img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+
+/* min-height reserverar utrymme för bildtexten så att kontrollerna flyttar sig mindre vid bildbyte.
+   En längre beskrivning kan fortfarande ta mer plats. */
+.tompa-bildspel figcaption {
+  min-height: 5em;
+  margin-top: 0.65rem;
+  color: #414841;
+}
+
+/* flex-wrap flyttar hela knappar eller räknaren till nästa rad när utrymmet tar slut.
+   gap håller isär kontrollerna även på flera rader. */
+.bildspelskontroller {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.tompa-profil button {
+  min-height: 44px;
+  border: 0;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+/* Porträttet ser ut som en bild även när det är klickbart. */
+.tompa-profil .tompa-portrattknapp {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border-radius: 12px 12px 0 0;
+  background: transparent;
+  cursor: inherit;
+}
+
+.tompa-profil :focus-visible {
+  outline: 2px solid #0a5c2b;
+  outline-offset: 3px;
+}
+
+.projektfilter,
+.projektlista {
+  display: grid;
+  gap: 1rem;
+}
+
+.projektfilter {
+  padding: 1rem;
+  background-color: #e5ede7;
+  border-radius: 8px;
+}
+
+.projektfilter label {
+  display: block;
+  margin-bottom: 0.25rem;
+  font-weight: bold;
+}
+
+/* border-box räknar in padding och kant i bredden så att fälten ryms i sin Grid-kolumn. */
+.projektfilter input,
+.projektfilter select {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 44px;
+  padding: 0.5rem 0.7rem;
+  border: 1px solid #777;
+  border-radius: 6px;
+  background: #fff;
+  color: inherit;
+  font: inherit;
+}
+
+#aterstall-projektfilter {
+  justify-self: start;
+  align-self: end;
+}
+
+#projektstatus {
+  color: #414841;
+}
+
+.projektlista {
+  align-items: start;
+}
+
+.tompa-projektkort {
+  border-top: 3px solid #0e7c3a;
+}
+
+.tompa-projektkort h3 {
+  margin: 0.35rem 0;
+  font-size: 1.35rem;
+  line-height: 1.3;
+}
+
+.tompa-projektkort .projekt-meta {
+  margin: 0;
+  color: #0a5c2b;
+  font-size: 0.9rem;
+  font-weight: bold;
+}
+
+.tompa-projektkort .projekt-kund {
+  margin: 0.35rem 0;
+  font-weight: bold;
+}
+
+.projekt-detaljer {
+  margin: 0.9rem 0 0;
+  padding-top: 0.75rem;
+  border-top: 1px solid #d5dbd8;
+}
+
+.projekt-detaljer dt {
+  font-weight: bold;
+}
+
+.projekt-detaljer dd {
+  margin: 0 0 0.6rem;
+}
+
+.projekt-detaljer dd:last-child {
+  margin-bottom: 0;
+}
+
+/* Hela nyckeltalsrutor flyttas till nästa rad när kortet blir för smalt. */
+.projekt-statistik {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: 0.75rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.projekt-statistik li {
+  flex-grow: 1;
+  flex-shrink: 1;
+  flex-basis: 7rem;
+  padding: 0.6rem;
+  border-radius: 6px;
+  background-color: #e5ede7;
+  text-align: center;
+}
+
+.projekt-statistik-tal {
+  display: block;
+  color: #0e7c3a;
+  font-size: 1.75rem;
+  font-weight: bold;
+}
+
+.projekt-statistik-etikett {
+  display: block;
+  font-size: 0.9rem;
+}
+
+/* PROJEKTDETALJER | JavaScript sätter klassen oppet vid första klicket. */
+.projekt-detaljer.oppet {
+  animation-name: visa-detaljer;
+  animation-duration: 250ms;
+  animation-timing-function: ease-out;
+}
+
+@keyframes visa-detaljer {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Byt från en till flera kolumner på större skärmar (kursboken, kapitel 17). */
+/* RESPONSIV LAYOUT | Från 800 px visas presentation, arbetsprover och projekt i kolumner. */
+@media (min-width: 800px) {
+  .tompa-presentation {
+    grid-template-columns: 1fr 2fr;
+  }
+
+  .tompa-om h2 {
+    font-size: 3.25rem;
+  }
+
+  .tompa-arbete,
+  .projektlista {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .projektfilter {
+    grid-template-columns: 2fr 1fr 1.25fr auto;
+  }
+
+  .tompa-panel,
+  .tompa-projektkort {
+    padding: 1.25rem;
+  }
+}

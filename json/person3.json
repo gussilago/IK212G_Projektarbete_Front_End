@@ -1,0 +1,27 @@
+[
+    {
+        "titel": "Andra halvlek",
+        "kund": "Västerby IF",
+        "beskrivning": "Jag utvecklade en lösning för insamling och vidareförsäljning av begagnade fotbollsskor. Syftet var att minska resursslöseriet och ge fotbollsskorna en längre livslängd."
+    },
+    {
+        "titel": "Fotboll för alla",
+        "kund": "Framtidens Fotboll",
+        "beskrivning": "Jag organiserade en insamling av fotbollsutrustning som donerades till barn och ungdomar som inte har råd med egen utrustning."
+    },
+    {
+        "titel": "Grön leverans",
+        "kund": "Nordic Sport AB",
+        "beskrivning": "Jag arbetade med att samordna leveranser för att minska antalet transporter och deras påverkan på miljön."
+    },
+    {
+        "titel": "Plastfri paketering",
+        "kund": "Sportpartner AB",
+        "beskrivning": "Jag tog fram återvinningsbara förpackningar av kartong och papper för att ersätta onödiga plastförpackningar."
+    },
+    {
+        "titel": "Utrustningsbanken",
+        "kund": "Lindbacka FK",
+        "beskrivning": "Jag utvecklade en utlåningstjänst där föreningens medlemmar kan låna fotbollsutrustning istället för att köpa ny."
+    }
+]

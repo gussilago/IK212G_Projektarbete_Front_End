@@ -1,0 +1,184 @@
+/* GEMENSAM STIL | Regler för text, sidlayout och navigation som HTML-sidorna delar.
+   Sidornas egna CSS-filer kompletterar grundreglerna för sina element. */
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  color: #1a1a1a;
+  background-color: #f4f6f5;
+}
+
+/* NAVIGATION | header använder Flexbox för logotyp och meny. flex-wrap ger plats för en ny rad
+   när delarna inte ryms bredvid varandra. Själva sidbytet sköts av länkarna i HTML. */
+header {
+  background-color: #0d0d0d;
+  border-bottom: 4px solid #0E7C3A;
+  padding: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+}
+
+h1 {
+  margin: 0 0 0.75rem 0;
+  color: #ffffff;
+  font-size: 1.8rem;
+  letter-spacing: 1px;
+}
+
+#menu-toggle {
+  display: none;
+}
+
+#menuIcon {
+  font-size: 1.8rem;
+  cursor: pointer;
+  color: #ffffff;
+}
+
+#menu {
+  display: none;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+#menu li {
+  margin: 0.2rem 0;
+}
+
+#menu a {
+  color: #ffffff;
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  display: inline-block;
+  border-radius: 2rem;
+  transition: background-color 0.3s;
+}
+
+#menu a:hover {
+  background-color: #0E7C3A;
+}
+
+/* GEMENSAM STIL | .btn ger länkar och knappar samma utseende. HTML avgör vad de gör vid aktivering. */
+.btn {
+  display: inline-block;
+  background-color: #0E7C3A;
+  color: #ffffff;
+  padding: 0.5rem 1.2rem;
+  border-radius: 20px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 0.9rem;
+  transition: background-color 0.3s;
+}
+
+.btn:hover {
+  background-color: #0a5c2b;
+}
+
+/* MOBILMENY | Etiketten #menuIcon växlar kryssrutan. :checked visar länkarna när rutan är vald. */
+@media (max-width: 767.98px) {
+  /* Dölj kryssrutan visuellt och visa fokus på ikonen när man använder Tab. */
+  #menu-toggle {
+    display: block;
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: 0;
+    opacity: 0;
+  }
+
+  #menu-toggle:focus-visible + #menuIcon {
+    outline: 2px solid #fff;
+    outline-offset: 4px;
+  }
+
+  /* width: 100% ger navigationen en egen rad under loggan och ikonen. */
+  .huvudnavigation {
+    width: 100%;
+  }
+
+  /* ~ hittar navigationen efter kryssrutan. Menylistan visas bara när rutan är ikryssad. */
+  #menu-toggle:checked ~ .huvudnavigation #menu {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+/* max-width begränsar innehållets bredd på stora skärmar. Padding håller texten från sidkanterna. */
+main {
+  max-width: 1000px;
+  min-height: 60vh;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+h2 {
+  margin-top: 2rem;
+  padding-left: 0.75rem;
+  color: #0d0d0d;
+  border-left: 6px solid #0E7C3A;
+}
+
+p {
+  font-size: 1.05rem;
+}
+
+footer {
+  background-color: #0d0d0d;
+  border-top: 4px solid #0E7C3A;
+  color: #ffffff;
+  text-align: center;
+  padding: 1rem;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-img {
+  width: 60px;
+  height: auto;
+  margin: 0;
+}
+
+.logo-container h1 {
+  margin: 0;
+}
+
+/* RESPONSIV LAYOUT | Från 768 px visas länkarna direkt och mobilikonen döljs. */
+@media (min-width: 768px) {
+  header {
+    padding: 1rem 2rem;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+
+  #menuIcon {
+    display: none;
+  }
+
+  #menu {
+    display: flex;
+  }
+
+  #menu li {
+    margin: 0 0.2rem;
+  }
+
+  main {
+    padding: 3rem 2rem;
+  }
+
+  h2 {
+    font-size: 1.8rem;
+  }
+}

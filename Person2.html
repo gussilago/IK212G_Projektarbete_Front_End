@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calle Örn</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/person2.css">
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js" defer></script>
+    <script src="js/person2.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <div class="logo-container">
+            <img src="bilder/Logga.png" class="logo-img" alt="">
+            <h1>Matchstart</h1>
+        </div>
+
+        <input type="checkbox" id="menu-toggle" aria-label="Meny" aria-controls="menu">
+        <label for="menu-toggle" id="menuIcon">&#9776;</label>
+
+        <nav class="huvudnavigation" aria-label="Huvudmeny">
+            <ul id="menu">
+                <li><a href="index.html">Startsida</a></li>
+                <li><a href="anstallda.html">Anställda</a></li>
+                <li><a href="kontakt.html">Kontakt</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <a href="anstallda.html">Tillbaka till Anställda</a>
+
+        <section class="presentation">
+            <img src="bilder/Person2.png" alt="Calle Örn" class="profilbild">
+
+            <div>
+                <h2>Calle Örn</h2>
+                <p class="yrkesroll">Produkt- och sortimentsansvarig</p>
+                <p>Rätt utrustning för varje match.</p>
+            </div>
+        </section>
+
+        <section class="om-mig">
+            <h2>Om mig</h2>
+
+            <p>Bra utrustning gör skillnad, oavsett om du spelar i division sex eller står på läktaren varje hemmamatch.
+                Det är därför jag älskar att hitta produkter som både håller hög kvalitet och känns rätt för den som
+                använder dem. För mig handlar fotboll inte bara om själva spelet, utan också om allt runt omkring som
+                gör upplevelsen bättre.</p>
+
+            <p>På Matchstart ansvarar jag för vårt sortiment och för kontakten med våra leverantörer. Ena dagen testar
+                jag nya fotbollsskor, bollar och handskar, nästa dag jämför jag produkter och förhandlar om priser inför
+                en ny säsong. Jag tycker om att hålla koll på de senaste trenderna inom fotbollsutrustning och hitta
+                produkter som verkligen gör skillnad för våra kunder.</p>
+
+            <p>Mitt mål är att se till att alla hittar rätt utrustning, oavsett erfarenhet, budget eller ambitionsnivå.
+                Det ska vara lika enkelt för en nybörjare att komma igång som för en erfaren spelare att hitta det där
+                lilla extra.</p>
+
+            <h2>Mitt arbetssätt</h2>
+
+            <p>Jag väljer hellre färre produkter som jag verkligen kan stå för än en lång lista med utrustning som ingen
+                har provat ordentligt. För mig är kvalitet, funktion och hållbarhet alltid viktigare än att bara ha så
+                många produkter som möjligt. Allt vi säljer ska fylla ett syfte och passa både nybörjaren som precis har
+                börjat spela och den som tränar fem gånger i veckan.</p>
+
+            <p>Jag vill att det ska vara enkelt för kunderna att hitta utrustning som passar just deras behov. Därför
+                försöker jag förstå vad olika spelare och supportrar faktiskt letar efter innan jag tar in nya
+                produkter. Genom att ha koll på marknaden och lyssna på kundernas önskemål kan jag utveckla ett
+                sortiment som känns genomtänkt och relevant.</p>
+        </section>
+
+        <div class="kompetenser-och-bildspel">
+
+            <section class="kompetenser">
+                <h2>Mina kompetenser</h2>
+
+                <p>Produktsortiment – 90%</p>
+                <div class="stapel">
+                    <div class="stapelfyllning niva-90"></div>
+                </div>
+
+                <p>Inköp och avtal – 85%</p>
+                <div class="stapel">
+                    <div class="stapelfyllning niva-85"></div>
+                </div>
+
+                <p>Webbutveckling – 75%</p>
+                <div class="stapel">
+                    <div class="stapelfyllning niva-75"></div>
+                </div>
+
+                <p>Marknadskunskap – 80%</p>
+                <div class="stapel">
+                    <div class="stapelfyllning niva-80"></div>
+                </div>
+
+                <p>Leverantörskontakter – 85%</p>
+                <div class="stapel">
+                    <div class="stapelfyllning niva-85"></div>
+                </div>
+            </section>
+
+            <section class="bildspel">
+                <h2>Mina framtagna produkter</h2>
+                <img id="bildspel-bild" src="bilder/calle/skor.png" alt="Fotbollsskor">
+
+                <div class="bildspel-knappar">
+                    <button type="button" id="knapp-forra" class="btn">Föregående</button>
+                    <button type="button" id="knapp-nasta" class="btn">Nästa</button>
+                </div>
+            </section>
+
+        </div>
+
+        <section class="projekt">
+            <h2>Mina projekt</h2>
+
+            <label for="sokprojekt">Sök projekt:</label>
+            <input type="search" id="sokprojekt" placeholder="Sök på projektnamn">
+
+            <label for="sortering">Sortera projekt:</label>
+            <select id="sortering">
+                <option value="stigande">A-Ö</option>
+                <option value="fallande">Ö-A</option>
+            </select>
+
+            <p id="projektstatus"></p>
+
+            <div id="projektlista"></div>
+        </section>
+
+    </main>
+</body>
+
+</html>

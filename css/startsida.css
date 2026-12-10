@@ -1,0 +1,201 @@
+/* STARTSIDA | Sidans layout kompletterar style.css. INTRO reglerar bara bollen och planen. */
+.startsida-sida {
+  display: grid;
+  grid-template-rows: 1fr auto;
+  min-height: 100vh;
+  background-color: #fff;
+}
+
+/* Beskär planbilden så att den håller sig inom sidfoten. */
+.stadion-plan {
+  position: relative;
+  overflow: hidden;
+  min-width: 0;
+  height: 122px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+
+/* Den breda planbilden centreras. Nederkanten sänks i sidfoten för att visa målet. */
+.stadion-planyta {
+  position: absolute;
+  bottom: -68px;
+  left: 50%;
+  width: 1200px;
+  transform: translateX(-50%);
+}
+
+.stadion-gras {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Innehållets layout gäller både under och efter skottet. */
+/* min-width: 0 låter Grid-rutan krympa så att innehållets minsta bredd inte styr sidans bredd. */
+.stadion-innehall {
+  min-width: 0;
+}
+
+.startsida {
+  max-width: 1120px;
+  min-height: 0;
+  padding-top: 1.5rem;
+  padding-bottom: 1.5rem;
+}
+
+.startsida-intro {
+  margin-bottom: 2rem;
+}
+
+.startsida-intro h2 {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 2.5rem;
+  letter-spacing: -0.045em;
+  line-height: 1.05;
+}
+
+/* max-width: 54ch begränsar radlängden på breda skärmar. På smala skärmar kan texten brytas tidigare. */
+.startsida-intro p {
+  max-width: 54ch;
+  margin: 0.85rem 0 1.1rem;
+}
+
+.startsida #sortiment-rubrik {
+  margin-top: 0;
+}
+
+.startsida-sortiment {
+  display: grid;
+  gap: 0.75rem 1rem;
+}
+
+.startsida-sortiment > div {
+  padding: 1rem;
+  border: 1px solid #d5dbd8;
+  border-radius: 8px;
+}
+
+.startsida-sortiment h3 {
+  margin: 0;
+}
+
+.startsida-sortiment p {
+  margin: 0.35rem 0 0;
+}
+
+/* flex-wrap flyttar hela länkar till nästa rad när de inte ryms. gap håller isär länkarna på båda raderna. */
+.startsida-lankar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+  margin: 1rem 0 0;
+}
+
+.startsida-lankar a {
+  color: #0a5c2b;
+  text-underline-offset: 0.2em;
+}
+
+/* INTRO | startsida.js lägger till stadion-intro så att en större del av planen visas före och under skottet. */
+.stadion-intro .stadion-plan {
+  height: 245px;
+}
+
+.stadion-intro .stadion-planyta {
+  bottom: 0;
+}
+
+/* Bollens position anges i procent av planbildens yta. */
+.stadion-boll {
+  display: none;
+  position: absolute;
+  top: 88%;
+  left: 46.5%;
+  width: 42px;
+  height: auto;
+  transform: translate(-50%, -50%);
+}
+
+.stadion-intro .stadion-boll {
+  display: block;
+}
+
+.boll-skjuts {
+  animation: skjutBoll 900ms ease-out;
+}
+
+/* Skottet slutar strax till vänster om målets mitt (kursboken, kapitel 18). */
+@keyframes skjutBoll {
+  to {
+    top: 63.5%;
+    left: 48.4%;
+  }
+}
+
+/* INTRO | stadion-klar låter CSS övergå till sidfotens vanliga höjd efter skottet. */
+.stadion-klar .stadion-plan {
+  transition: height 1000ms ease-in-out;
+}
+
+/* Sänk bilden i samma takt som sidfoten krymper så att målet förblir synligt. */
+.stadion-klar .stadion-planyta {
+  transition: bottom 1000ms ease-in-out;
+}
+
+/* Anpassa bilder och kolumner efter skärmbredden (LK4 och FL4). */
+/* RESPONSIV LAYOUT | Planens mått ändras vid 768 och 1600 px. Huvudinnehållet får två kolumner vid 1050 px. */
+@media (min-width: 768px) {
+  .stadion-intro .stadion-plan {
+    height: 360px;
+  }
+
+  .stadion-plan {
+    height: 175px;
+  }
+
+  .stadion-planyta {
+    width: 1920px;
+    bottom: -141px;
+  }
+
+  .startsida-sortiment {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (min-width: 1050px) {
+  .startsida {
+    display: grid;
+    grid-template-columns: 1.05fr 1fr;
+    gap: 4rem;
+    align-items: start;
+  }
+
+  .startsida-intro {
+    margin-bottom: 0;
+  }
+
+  .startsida-intro h2 {
+    font-size: 4rem;
+  }
+}
+
+@media (min-width: 1600px) {
+  .stadion-intro .stadion-plan {
+    height: 620px;
+  }
+
+  .stadion-plan {
+    height: 240px;
+  }
+
+  .stadion-planyta {
+    width: 3600px;
+    bottom: -320px;
+  }
+}
+

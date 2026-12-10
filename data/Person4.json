@@ -1,0 +1,129 @@
+[
+    {
+        "id": 1,
+        "titel": "Avspark Cup",
+        "kund": "Bergslagens Fotbollsallians",
+        "ar": 2026,
+        "kategori": "Evenemang",
+        "beskrivning": "Planering och marknadsföring av en regional ungdomsturnering med fokus på fotbollsglädje, föreningsliv och gemenskap.",
+        "uppdrag": "Utveckla ett enhetligt turneringskoncept och öka antalet deltagande föreningar genom riktad kommunikation och lokala samarbeten.",
+        "ansvar": "Projektplanering, kampanjmaterial, digital kommunikation, sponsorkontakter och koordinering av aktiviteter på plats.",
+        "resultat": "32 deltagande lag, cirka 480 spelare och sex lokala samarbetspartners.",
+        "statistik": [
+            {
+                "varde": 32,
+                "enhet": "",
+                "etikett": "deltagande lag"
+            },
+            {
+                "varde": 480,
+                "enhet": "",
+                "etikett": "spelare"
+            },
+            {
+                "varde": 6,
+                "enhet": "",
+                "etikett": "samarbetspartners"
+            }
+        ]
+    },
+    {
+        "id": 2,
+        "titel": "Hela läktaren",
+        "kund": "Västerängs FK",
+        "ar": 2025,
+        "kategori": "Marknadsföring",
+        "beskrivning": "Publikkampanj för att öka besöksantalet vid föreningens hemmamatcher och stärka relationen till lokalsamhället.",
+        "uppdrag": "Attrahera nya supportrar och göra matchdagarna mer tillgängliga och attraktiva för barnfamiljer.",
+        "ansvar": "Kampanjstrategi, sociala medier, affischer, familjeaktiviteter och samarbete med lokala företag.",
+        "resultat": "28 procent högre genomsnittlig publiksiffra under kampanjperioden.",
+        "statistik": [
+            {
+                "varde": 28,
+                "enhet": "%",
+                "etikett": "publikökning"
+            }
+        ]
+    },
+    {
+        "id": 3,
+        "titel": "Framtidens Fotboll",
+        "kund": "Nordstad Sportstiftelse",
+        "ar": 2026,
+        "kategori": "Evenemang",
+        "beskrivning": "Ett fotbollsevenemang där barn och ungdomar får prova organiserad fotboll utan krav på tidigare erfarenhet eller egen utrustning.",
+        "uppdrag": "Sänka tröskeln till föreningsidrotten och nå ungdomar som ännu inte är aktiva inom organiserad fotboll.",
+        "ansvar": "Evenemangskoncept, föreningskontakter, informationsmaterial, aktivitetsplanering och samordning med volontärer.",
+        "resultat": "240 deltagare och åtta medverkande fotbollsföreningar.",
+        "statistik": [
+            {
+                "varde": 240,
+                "enhet": "",
+                "etikett": "deltagare"
+            },
+            {
+                "varde": 8,
+                "enhet": "",
+                "etikett": "fotbollsföreningar"
+            }
+        ]
+    },
+    {
+        "id": 4,
+        "titel": "Matchdagspartner",
+        "kund": "Nordkraft Energi AB",
+        "ar": 2025,
+        "kategori": "Partnerskap",
+        "beskrivning": "Utveckling av ett sponsringskoncept där företagets engagemang för lokal idrott synliggörs under fotbollsmatcher.",
+        "uppdrag": "Skapa ett långsiktigt sponsorsamarbete med tydliga värden för både företaget och deltagande fotbollsföreningar.",
+        "ansvar": "Sponsringsstrategi, kommunikationsplan, exponeringsytor och gemensamma publikaktiviteter.",
+        "resultat": "Tre föreningssamarbeten och tolv genomförda matchdagsaktiviteter.",
+        "statistik": [
+            {
+                "varde": 3,
+                "enhet": "",
+                "etikett": "föreningssamarbeten"
+            },
+            {
+                "varde": 12,
+                "enhet": "",
+                "etikett": "matchdagsaktiviteter"
+            }
+        ]
+    },
+    {
+        "id": 5,
+        "titel": "Klubbidentitet 2026",
+        "kund": "Sjövik United",
+        "ar": 2026,
+        "kategori": "Varumärke",
+        "beskrivning": "Utveckling av föreningens visuella kommunikation inför en ny säsong, med fokus på sammanhållning och igenkänning.",
+        "uppdrag": "Skapa ett mer enhetligt och professionellt uttryck i föreningens externa kommunikation.",
+        "ansvar": "Varumärkesanalys, grafiska riktlinjer, kampanjkoncept och mallar för digital publicering.",
+        "resultat": "En gemensam visuell identitet för föreningens samtliga lag och digitala kanaler.",
+        "statistik": []
+    },
+    {
+        "id": 6,
+        "titel": "Fotbollsfesten",
+        "kund": "Mellansvenska Eventgruppen",
+        "ar": 2024,
+        "kategori": "Evenemang",
+        "beskrivning": "En publik fotbollsdag med teknikstationer, produktutställningar, tävlingar och aktiviteter för besökare i olika åldrar.",
+        "uppdrag": "Samla fotbollsintresserade, föreningar och näringsliv under ett gemensamt evenemang.",
+        "ansvar": "Konceptutveckling, budgetplanering, utställarkontakter, marknadsföring och koordinering på plats.",
+        "resultat": "Cirka 1 200 besökare och 14 medverkande utställare.",
+        "statistik": [
+            {
+                "varde": 1200,
+                "enhet": "",
+                "etikett": "besökare"
+            },
+            {
+                "varde": 14,
+                "enhet": "",
+                "etikett": "utställare"
+            }
+        ]
+    }
+]

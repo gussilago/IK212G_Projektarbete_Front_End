@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<!-- STARTSIDA | Innehåller navigation och sortiment. startsida.css formger planen och startsida.js styr introt. -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matchstart - Startsida</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/startsida.css">
+    <script src="js/startsida.js" defer></script>
+</head>
+
+<body class="startsida-sida">
+
+    <div class="stadion-innehall">
+        <!-- NAVIGATION | Sidhuvudet använder samma struktur som övriga sidor. Länkarnas href leder till andra dokument. -->
+        <header>
+            <div class="logo-container">
+                <img src="bilder/Logga.png" class="logo-img" alt="">
+                <h1>Matchstart</h1>
+            </div>
+
+            <!-- MOBILMENY | Klick på etiketten växlar #menu-toggle. style.css använder rutans läge för att visa menyn (LK4). -->
+            <input type="checkbox" id="menu-toggle" aria-label="Meny" aria-controls="menu">
+            <label for="menu-toggle" id="menuIcon">&#9776;</label>
+
+            <!-- ARIA namnger menyn och markerar aktuell sida (kursboken, kapitel 5). -->
+            <nav class="huvudnavigation" aria-label="Huvudmeny">
+                <ul id="menu">
+                    <li><a href="index.html" aria-current="page">Startsida</a></li>
+                    <li><a href="anstallda.html">Anställda</a></li>
+                    <li><a href="kontakt.html">Kontakt</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main class="startsida">
+            <section class="startsida-intro" aria-labelledby="intro-rubrik">
+                <h2 id="intro-rubrik">Redo för avspark?</h2>
+                <p>
+                    Matchstart är fotbollsbutiken för dig som spelar själv eller hejar från läktaren.
+                    Hos oss hittar du fotbollsskor för planen och matchtröjor från olika lag.
+                </p>
+
+            </section>
+
+            <!-- STARTSIDA | id="sortiment" är målet för länkar med #sortiment. aria-labelledby pekar på avsnittets rubrik. -->
+            <section id="sortiment" aria-labelledby="sortiment-rubrik">
+                <h2 id="sortiment-rubrik">Vårt sortiment</h2>
+                <div class="startsida-sortiment">
+                    <div>
+                        <h3>Fotbollsskor</h3>
+                        <p>Hitta skor för underlaget du spelar på, från naturgräs till konstgräs.</p>
+                    </div>
+                    <div>
+                        <h3>Matchtröjor</h3>
+                        <p>Bär ditt lags färger på läktaren, framför matchen eller till vardags.</p>
+                    </div>
+                </div>
+                <p class="startsida-lankar">
+                    <a href="anstallda.html">Träffa vårt team</a>
+                    <a href="kontakt.html">Kontakta oss</a>
+                </p>
+            </section>
+        </main>
+    </div>
+
+    <!-- INTRO | Planen och bollen är dekorativa. .stadion-planyta ger bollen och målet samma bildyta.
+         startsida.js byter klasserna som startsida.css använder för skottet och sidfotens övergång. -->
+    <footer class="stadion-plan" aria-hidden="true">
+        <div class="stadion-planyta">
+            <img class="stadion-gras" src="bilder/startsida_bot_front.png" alt="" width="2172" height="724">
+            <img class="stadion-boll" src="bilder/fotboll_animation.png" alt="" width="1254" height="1254">
+        </div>
+    </footer>
+</body>
+
+</html>
